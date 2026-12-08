@@ -1,0 +1,18 @@
+{
+  "type": "micro",
+  "wake_word": "OK Kasandro",
+  "author": "Custom",
+  "website": "",
+  "version": 2,
+  "model": "ok_kasandro.tflite",
+  "trained_languages": [
+    "cs"
+  ],
+  "micro": {
+    "probability_cutoff": 0.85,
+    "sliding_window_size": 5,
+    "feature_step_size": 10,
+    "tensor_arena_size": 30000,
+    "minimum_esphome_version": "2024.7.0"
+  }
+}
